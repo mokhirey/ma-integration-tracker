@@ -1,0 +1,11 @@
+system,applies_to,required_on_day1,notes,data_status
+Google Workspace,all,yes,Identity,"FAKE — synthetic demo row, not a real person or company"
+Slack,all,yes,,"FAKE — synthetic demo row, not a real person or company"
+Rippling,all,yes,HRIS / payroll,"FAKE — synthetic demo row, not a real person or company"
+Notion,all,yes,,"FAKE — synthetic demo row, not a real person or company"
+Navan,all,no,"Expenses; required shortly after Day 1 in this demo, treated as required so leftovers show up.","FAKE — synthetic demo row, not a real person or company"
+GitHub,Engineering|Research|IT,yes,,"FAKE — synthetic demo row, not a real person or company"
+Jira,Engineering|Research|IT|Product,yes,,"FAKE — synthetic demo row, not a real person or company"
+Salesforce,Sales|Customer Success,yes,,"FAKE — synthetic demo row, not a real person or company"
+QuickBooks,Finance|Accounting,yes,Least privilege,"FAKE — synthetic demo row, not a real person or company"
+Causal,Finance|Accounting,no,FP&A,"FAKE — synthetic demo row, not a real person or company"

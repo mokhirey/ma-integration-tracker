@@ -1,0 +1,10 @@
+target_title,acquirer_title,acquirer_level,acquirer_department,confidence,notes,data_status
+Software Engineer,Software Engineer,L4,Engineering,high,Default Harbor mid-level SWE to L4 pending manager confirmation.,"FAKE — synthetic demo row, not a real person or company"
+Sr. Software Engineer,Software Engineer,L5,Engineering,high,,"FAKE — synthetic demo row, not a real person or company"
+Full Stack Dev,Software Engineer,L4,Engineering,medium,Confirm scope; Harbor used this title for both product and internal tools work.,"FAKE — synthetic demo row, not a real person or company"
+People Ops Generalist,People Operations Partner,P3,People,high,,"FAKE — synthetic demo row, not a real person or company"
+Head of Ops,Staff Operations,L6,Operations,medium,Level and compensation need a review with the CEO's office before the offer is finalized.,"FAKE — synthetic demo row, not a real person or company"
+Account Executive,Account Executive,AE2,Sales,high,,"FAKE — synthetic demo row, not a real person or company"
+Research Scientist,Research Scientist,L4,Research,high,,"FAKE — synthetic demo row, not a real person or company"
+Data Analyst II,Data Analyst,L4,Finance,high,,"FAKE — synthetic demo row, not a real person or company"
+Finance Manager,Finance Manager,L5,Finance,high,,"FAKE — synthetic demo row, not a real person or company"

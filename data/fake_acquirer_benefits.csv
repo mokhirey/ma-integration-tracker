@@ -1,0 +1,7 @@
+benefit,acquirer_offering,typical_target_offering,severity,integration_note,data_status
+Medical,"Aetna PPO or Kaiser, start-date effective",Blue Shield,info,Harbor employees will re-elect medical on Cedar's Aetna / Kaiser plans. Coverage is written to start on Day 1 so nobody has a gap.,"FAKE — synthetic demo row, not a real person or company"
+Dental,Yes,Yes,info,Dental is offered on both sides; still collect a new election.,"FAKE — synthetic demo row, not a real person or company"
+Vision,"Yes, elective",Not offered,warning,"Harbor did not offer vision. Every incoming employee should be walked through a vision election, even if they previously had none.","FAKE — synthetic demo row, not a real person or company"
+PTO,"Accrued, 15 days at start",Unlimited PTO,warning,"This is the change people will feel. Harbor's unlimited PTO becomes Cedar's accrued bank. Spell out the opening balance and the approval path before Day 1, in writing.","FAKE — synthetic demo row, not a real person or company"
+401k match,4% match,3% match,info,"Cedar's 401(k) match is 4%, vs. Harbor's 3%. Worth stating clearly in the benefits overview; it is an improvement, not a takeaway.","FAKE — synthetic demo row, not a real person or company"
+Parental leave,16 weeks,8 weeks,info,Cedar's parental leave (16 weeks) is longer than Harbor's (8 weeks). Confirm any Harbor employee currently on or about to take leave with People and Legal.,"FAKE — synthetic demo row, not a real person or company"

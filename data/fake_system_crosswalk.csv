@@ -1,0 +1,9 @@
+target_system,acquirer_system,notes,data_status
+BambooHR,Rippling,HRIS migration,"FAKE — synthetic demo row, not a real person or company"
+Google Workspace,Google Workspace,New tenant; do not keep Harbor accounts open,"FAKE — synthetic demo row, not a real person or company"
+Slack,Slack,New Cedar workspace,"FAKE — synthetic demo row, not a real person or company"
+GitLab,GitHub,Repo migration,"FAKE — synthetic demo row, not a real person or company"
+Expensify,Navan,Expense tool change,"FAKE — synthetic demo row, not a real person or company"
+HubSpot,Salesforce,Sales CRM change,"FAKE — synthetic demo row, not a real person or company"
+Notion,Notion,New workspace,"FAKE — synthetic demo row, not a real person or company"
+QuickBooks,QuickBooks,New company file / access,"FAKE — synthetic demo row, not a real person or company"
